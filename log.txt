@@ -1,0 +1,428 @@
+[Tue Nov  4 23:25:26 IST 2025] Starting Resume Upload
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+[Tue Nov  4 23:25:55 IST 2025] Finished Resume Upload
+[Wed Nov  5 16:30:27 IST 2025] Starting Resume Upload
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+[Wed Nov  5 16:31:00 IST 2025] Finished Resume Upload
+============================
+Script started at Wed Nov  5 21:28:56 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Wed Nov  5 21:29:24 IST 2025
+============================
+============================
+Script started at Wed Nov  5 21:42:35 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Wed Nov  5 21:43:03 IST 2025
+============================
+============================
+Script started at Wed Nov  5 21:58:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Wed Nov  5 21:58:35 IST 2025
+============================
+============================
+Script started at Thu Nov  6 12:00:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Thu Nov  6 12:00:34 IST 2025
+============================
+============================
+Script started at Thu Nov  6 21:58:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Thu Nov  6 21:58:32 IST 2025
+============================
+============================
+Script started at Fri Nov  7 12:00:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Fri Nov  7 12:00:39 IST 2025
+============================
+============================
+Script started at Fri Nov  7 21:58:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Fri Nov  7 21:58:33 IST 2025
+============================
+============================
+Script started at Sat Nov  8 12:02:23 IST 2025
+🚀 Opening Naukri login page...
+❌ Could not find email input field
+Current page title: Access Denied
+Current URL: https://www.naukri.com/nlogin/login
+Script finished at Sat Nov  8 12:03:54 IST 2025
+============================
+============================
+Script started at Sat Nov  8 21:58:00 IST 2025
+🚀 Opening Naukri login page...
+❌ Could not find email input field
+Current page title: Access Denied
+Current URL: https://www.naukri.com/nlogin/login
+Script finished at Sat Nov  8 21:59:31 IST 2025
+============================
+============================
+Script started at Sun Nov  9 12:00:00 IST 2025
+🚀 Opening Naukri login page...
+❌ Could not find email input field
+❌ Error: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x00000001009ab3d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x00000001009a3094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001004ba128 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73616
+3   chromedriver                        0x00000001004f52d4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315708
+4   chromedriver                        0x000000010051d5a0 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 480264
+5   chromedriver                        0x000000010051c9b8 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 477216
+6   chromedriver                        0x0000000100488a58 chromedriver + 100952
+7   chromedriver                        0x000000010096d81c cxxbridge1$str$ptr + 2688496
+8   chromedriver                        0x0000000100971038 cxxbridge1$str$ptr + 2702860
+9   chromedriver                        0x000000010094e634 cxxbridge1$str$ptr + 2561032
+10  chromedriver                        0x0000000100971910 cxxbridge1$str$ptr + 2705124
+11  chromedriver                        0x000000010093fed4 cxxbridge1$str$ptr + 2501800
+12  chromedriver                        0x0000000100486814 chromedriver + 92180
+13  dyld                                0x000000019fe34274 start + 2840
+
+Traceback (most recent call last):
+  File "/Users/alkarani/Desktop/Naukri/resume_upload.py", line 76, in <module>
+    print("Current page title:", driver.title)
+                                 ^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 494, in title
+    return self.execute(Command.GET_TITLE).get("value", "")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x00000001009ab3d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x00000001009a3094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001004ba128 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73616
+3   chromedriver                        0x00000001004f52d4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315708
+4   chromedriver                        0x000000010051d5a0 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 480264
+5   chromedriver                        0x000000010051c9b8 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 477216
+6   chromedriver                        0x0000000100488a58 chromedriver + 100952
+7   chromedriver                        0x000000010096d81c cxxbridge1$str$ptr + 2688496
+8   chromedriver                        0x0000000100971038 cxxbridge1$str$ptr + 2702860
+9   chromedriver                        0x000000010094e634 cxxbridge1$str$ptr + 2561032
+10  chromedriver                        0x0000000100971910 cxxbridge1$str$ptr + 2705124
+11  chromedriver                        0x000000010093fed4 cxxbridge1$str$ptr + 2501800
+12  chromedriver                        0x0000000100486814 chromedriver + 92180
+13  dyld                                0x000000019fe34274 start + 2840
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/alkarani/Desktop/Naukri/resume_upload.py", line 202, in <module>
+    print("Current page title:", driver.title if driver else "Driver not initialized")
+                                 ^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 494, in title
+    return self.execute(Command.GET_TITLE).get("value", "")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x00000001009ab3d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x00000001009a3094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001004ba128 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73616
+3   chromedriver                        0x00000001004f52d4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315708
+4   chromedriver                        0x000000010051d5a0 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 480264
+5   chromedriver                        0x000000010051c9b8 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 477216
+6   chromedriver                        0x0000000100488a58 chromedriver + 100952
+7   chromedriver                        0x000000010096d81c cxxbridge1$str$ptr + 2688496
+8   chromedriver                        0x0000000100971038 cxxbridge1$str$ptr + 2702860
+9   chromedriver                        0x000000010094e634 cxxbridge1$str$ptr + 2561032
+10  chromedriver                        0x0000000100971910 cxxbridge1$str$ptr + 2705124
+11  chromedriver                        0x000000010093fed4 cxxbridge1$str$ptr + 2501800
+12  chromedriver                        0x0000000100486814 chromedriver + 92180
+13  dyld                                0x000000019fe34274 start + 2840
+
+Script finished at Sun Nov  9 12:00:17 IST 2025
+============================
+============================
+Script started at Sun Nov  9 12:30:00 IST 2025
+🚀 Opening Naukri login page...
+❌ Could not find email input field
+Current page title: Home | Mynaukri
+Current URL: https://www.naukri.com/mnjuser/homepage
+Script finished at Sun Nov  9 12:31:33 IST 2025
+============================
+============================
+Script started at Sun Nov  9 13:10:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Sun Nov  9 13:10:40 IST 2025
+============================
+============================
+Script started at Sun Nov  9 21:58:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Sun Nov  9 21:58:42 IST 2025
+============================
+============================
+Script started at Mon Nov 10 12:30:01 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Mon Nov 10 12:30:44 IST 2025
+============================
+============================
+Script started at Mon Nov 10 13:10:00 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Mon Nov 10 13:10:41 IST 2025
+============================
+============================
+Script started at Tue Nov 11 12:39:37 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Tue Nov 11 12:40:15 IST 2025
+============================
+============================
+Script started at Tue Nov 11 12:44:07 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Tue Nov 11 12:44:44 IST 2025
+============================
+============================
+Script started at Tue Nov 11 12:50:18 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Tue Nov 11 12:50:56 IST 2025
+============================
+
+============================
+Script started at Tue Nov 11 12:52:18 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Tue Nov 11 12:52:55 IST 2025
+============================
+
+============================
+Script started at Tue Nov 11 12:55:26 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Tue Nov 11 12:56:04 IST 2025
+============================
+
+============================
+Script started at Tue Nov 11 12:57:17 IST 2025
+🚀 Opening Naukri login page...
+✅ Found email field with selector: usernameField
+✅ Found password field with selector: passwordField
+📝 Entering credentials...
+✅ Found login button with selector: //button[contains(text(),'Login')]
+🔐 Logging in...
+✅ Login successful!
+🏠 Navigating to profile page...
+✅ Found upload button with selector: attachCV
+📄 Uploading resume...
+✅ Resume uploaded successfully!
+Script finished at Tue Nov 11 12:57:54 IST 2025
+============================
+
+============================
+Script started at Tue Nov 11 13:13:21 IST 2025
+Traceback (most recent call last):
+  File "/Users/alkarani/Desktop/Naukri/resume_upload.py", line 49, in <module>
+    driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 555, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/selenium/webdriver/remote/errorhandler.py", line 233, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.JavascriptException: Message: javascript error: Cannot redefine property: webdriver
+  (Session info: chrome=142.0.7444.135)
+Stacktrace:
+0   chromedriver                        0x00000001005b73d8 cxxbridge1$str$ptr + 2941356
+1   chromedriver                        0x00000001005af094 cxxbridge1$str$ptr + 2907752
+2   chromedriver                        0x00000001000c62c4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74028
+3   chromedriver                        0x00000001000cc1f4 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 98396
+4   chromedriver                        0x00000001000ce5e8 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 107600
+5   chromedriver                        0x000000010014fcf8 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 637792
+6   chromedriver                        0x000000010014ed84 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 633836
+7   chromedriver                        0x0000000100101f18 _RNvCsgXDX2mvAJAg_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318848
+8   chromedriver                        0x000000010057981c cxxbridge1$str$ptr + 2688496
+9   chromedriver                        0x000000010057d038 cxxbridge1$str$ptr + 2702860
+10  chromedriver                        0x000000010055a634 cxxbridge1$str$ptr + 2561032
+11  chromedriver                        0x000000010057d910 cxxbridge1$str$ptr + 2705124
+12  chromedriver                        0x000000010054bed4 cxxbridge1$str$ptr + 2501800
+13  chromedriver                        0x000000010059da40 cxxbridge1$str$ptr + 2836500
+14  chromedriver                        0x000000010059dbc4 cxxbridge1$str$ptr + 2836888
+15  chromedriver                        0x00000001005aece4 cxxbridge1$str$ptr + 2906808
+16  libsystem_pthread.dylib             0x0000000188b6b2e4 _pthread_start + 136
+17  libsystem_pthread.dylib             0x0000000188b660fc thread_start + 8
+
+Script finished at Tue Nov 11 13:13:28 IST 2025
+============================
+
